@@ -19,7 +19,7 @@ import {
   Timer,
   Trash2,
   Upload
-} from 'lucide-react';
+} from '../components/Icons';
 import { useStore, importBackup, resetLearningData, setAutoNext, updateNickname } from '../lib/store';
 import { getOverallStats, getTodayStat, getWeek } from '../lib/selectors';
 import {

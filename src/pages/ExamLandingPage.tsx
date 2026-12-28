@@ -8,7 +8,7 @@ import {
   Shuffle,
   Timer,
   Trophy
-} from 'lucide-react';
+} from '../components/Icons';
 import { useStore } from '../lib/store';
 import { getBankExamStats } from '../lib/selectors';
 import { BANK_LIST } from '../lib/meta';

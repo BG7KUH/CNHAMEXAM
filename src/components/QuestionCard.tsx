@@ -7,7 +7,7 @@ import {
   Maximize2,
   Star,
   X
-} from 'lucide-react';
+} from '../components/Icons';
 import type { Question } from '../types';
 import { imageSrc } from '../lib/questions';
 import { topicName } from '../lib/meta';

@@ -8,7 +8,7 @@ import {
   RotateCcw,
   Star,
   Trash2
-} from 'lucide-react';
+} from '../components/Icons';
 import type { Bank, BankFilter, Question, ReviewKind, WrongEntry } from '../types';
 import { useStore, removeWrong, setWrongMastered, toggleFavorite, toggleFlag } from '../lib/store';
 import { indexByQid, useQuestions } from '../lib/questions';

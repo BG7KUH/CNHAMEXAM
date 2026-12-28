@@ -15,7 +15,7 @@ import {
   Timer,
   Trophy,
   XCircle
-} from 'lucide-react';
+} from '../components/Icons';
 import type { Bank, ExamResultSnapshot, ExamSession, Question } from '../types';
 import {
   abandonExamSession,

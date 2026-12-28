@@ -33,10 +33,10 @@
   --radius-md: 16px;
   --radius-lg: 22px;
   --radius-xl: 28px;
-  --font-sans: "Noto Sans SC", "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", SimSun, serif;
-  --font-display: "Barlow Condensed", "Arial Narrow", Impact, sans-serif;
-  --font-mono: "JetBrains Mono Variable", "JetBrains Mono", Consolas, "SFMono-Regular", monospace;
+  --font-sans: system-ui, sans-serif;
+  --font-serif: serif;
+  --font-display: system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
   --header-h: 72px;
   --container: 1240px;
 }

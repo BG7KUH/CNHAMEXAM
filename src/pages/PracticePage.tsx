@@ -12,7 +12,7 @@ import {
   RotateCcw,
   Search,
   Star
-} from 'lucide-react';
+} from '../components/Icons';
 import type { Bank, PracticeMode, PracticeSession, Question } from '../types';
 import {
   clearPracticeSession,

@@ -9,7 +9,7 @@ import {
   Flag,
   RotateCcw,
   Star
-} from 'lucide-react';
+} from '../components/Icons';
 import type { Bank, Question, ReviewKind } from '../types';
 import {
   recordStudyAnswer,

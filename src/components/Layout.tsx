@@ -5,7 +5,7 @@ import {
   Home,
   Timer,
   UserRound
-} from 'lucide-react';
+} from '../components/Icons';
 import { Brand } from './Brand';
 import { useStore } from '../lib/store';
 import { getActiveWrongCount } from '../lib/selectors';

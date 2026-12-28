@@ -9,7 +9,7 @@ import {
   Shuffle,
   Star,
   Timer
-} from 'lucide-react';
+} from '../components/Icons';
 import { useStore } from '../lib/store';
 import { getBankStats } from '../lib/selectors';
 import { BANK_LIST, BANK_META } from '../lib/meta';
